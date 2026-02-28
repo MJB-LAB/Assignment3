@@ -1,0 +1,5 @@
+Purpose of /etc/passwd? This is the file that contains the list of essential in>
+'Ps -e' & 'Ps -ef': is use to check running processes in Linux
+'sudo' is a root command that allow you perform priviledge permission and it re>
+use 'tail <filename.txt> to view the last 10 lines
+Cron-is a scheduler for repetitive task
